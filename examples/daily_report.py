@@ -10,5 +10,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from lake_level import summarize
 
-readings = [11.42, 11.45, 11.44, 11.47]
+readings = [
+    ("2026-01-01", 11.42),
+    ("2026-01-02", 11.45),
+    ("2026-01-03", 11.44),
+    ("2026-01-05", 11.47),
+]
 print(summarize(readings))
